@@ -1,0 +1,14 @@
+[project]
+name = "library-mccp"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastmcp>=3.4.4",
+    "load-dotenv>=0.1.0",
+    "mcp>=1.28.1",
+    "numpy>=2.5.1",
+    "openai>=2.46.0",
+    "requests>=2.34.2",
+]
